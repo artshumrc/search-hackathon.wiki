@@ -17,6 +17,7 @@
        * The visual display of information at the top of the search result page could be used for, perhaps displaying portraits of those authors who are most relevant to a particular search.
        * On the left-hand side, the information would have to be quite a bit more involved. Rather than “Filter by Asset Type” / “Filter by content Sources,” filters by Author, by title, etc. We could even provide a couple of main options (author/title) with icons, and then add a dropdown menu that would allow users to filter by other sorts of information (location of publication, date, genre, etc.)
        * Previewing passages makes sense, and another button could be used to select groups of passages, either to iterate the search, or to perform visualizations.
+
 (edited comments from Stephen Osadetz)
 
 **Main Goals**
