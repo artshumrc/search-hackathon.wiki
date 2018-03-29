@@ -1,11 +1,17 @@
 **References**
-* [Reference material](https://github.com/artshumrc/search-hackathon/tree/master/Design_Branding)
-* [Background reading](https://github.com/artshumrc/search-hackathon/tree/master/Background%20Reading)
+* Github Contents
+     * [Design branding reference material](https://github.com/artshumrc/search-hackathon/tree/master/Design_Branding)
+     * [Search engine background reading](https://github.com/artshumrc/search-hackathon/tree/master/Background%20Reading)
 
 **Main Goals**
 * Develop the various possibilities for the branding of our search engine
 * Describe the visual identity of our search engine
-    * Compare what we’re developing to other search platforms that already exist (Google, Eighteenth Century Collections Online, HathiTrust, JSTOR, EEBO, etc.)
+    * Compare what we’re developing to other search platforms that already exist
+       * [Google](https://www.google.com/search?rlz=1C5CHFA_enUS715US716&ei=Xu28WuzxDpLL_QaQn62wCw&q=Google+search&oq=Google+search&gs_l=psy-ab.3..0i7i30k1l3j0i131i67k1j0i131k1j0j0i7i30k1l4.7381.8291.0.10573.6.6.0.0.0.0.92.520.6.6.0....0...1c.1.64.psy-ab..0.6.519....0.b80LBxtu3FY)
+       * [Eighteenth Century Collections Online](https://www.gale.com/primary-sources/eighteenth-century-collections-online)
+       * [HathiTrust](https://www.hathitrust.org/)
+       * [JSTOR](https://www.jstor.org/)
+       * [EEBO](https://eebo.chadwyck.com/home)
     * Emphasize the fact that what sets our search engine apart is that it involves “concept search,” rather than keyword search
     * Talk with the Research Exploration group to find relevant eighteenth-century images for the prototype
 
@@ -15,8 +21,6 @@
 1. Develop one-pagers, other explanatory material (print);
 1. Develop tutorial material for search algorithm (video or print)
 1. Develop web videos to demonstrate how to use the search engine
-
-**Github Contents**
 
 **Challenges**
 * Currently, our prototype website will be used to search a database of English-language 18th-Century texts
