@@ -3,6 +3,12 @@
      * [Design branding reference material](https://github.com/artshumrc/search-hackathon/tree/master/Design_Branding)
      * [Search engine background reading](https://github.com/artshumrc/search-hackathon/tree/master/Background%20Reading)
 
+**Harvard references**
+* [Style Guidelines & Best Practices](https://guidelines.hwp.harvard.edu/)
+* [Harvard Web Publishing resources](https://hwp.harvard.edu/resources)
+* [Harvard Online Accessibility](https://accessibility.huit.harvard.edu/)
+* [HUIT Brand Guidelines and Templates](https://intranet.huit.harvard.edu/staff-tools/huit-brand-guidelines-and-templates)
+
 **Main Goals**
 * Develop the various possibilities for the branding of our search engine
 * Describe the visual identity of our search engine
