@@ -13,7 +13,7 @@ The heatmap itself, when combined with a sort by the total number of unique keyw
 Creating a column that says how many of your keywords appear in the passage, using the formula: 
 =COUNTIF(I2:X2, ">0")
 
-Create a heat map of keywords to visualize the relative frequencies of keywords to each other. Because there are so many zeros and the numbers are very unevenly distributed, the green-white color scale seems to work best. ![screenshot of choosing green-white color scale in Excel](https://drive.google.com/file/d/1QqhqIvinqHRF9BhWNl1uCMN40mIsYmlf/view?usp=sharing)
+Create a heat map of keywords to visualize the relative frequencies of keywords to each other. Because there are so many zeros and the numbers are very unevenly distributed, the green-white color scale seems to work best. See screenshot: [https://drive.google.com/file/d/1QqhqIvinqHRF9BhWNl1uCMN40mIsYmlf/view?usp=sharing](https://drive.google.com/file/d/1QqhqIvinqHRF9BhWNl1uCMN40mIsYmlf/view?usp=sharing)
 
 Question of whether it’s more interesting to be able to compare the raw counts of the word occurrences or to compare the count relative to the maximum frequency of that particular word in your results. (e.g. if word x appears very frequently in your passages, and word y is infrequent, do you want a heat map to show 1 occurrence of word y at the same heat level as 20 occurrences of the word x?) Or maybe ratio of word x to the total number of keywords in the passage (keywordsCount)
 
