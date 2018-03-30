@@ -1,7 +1,6 @@
 **Day One outcomes**
-* Core Story and User Interviews, by Brian Thurber
-* Branding concepts, Gwen Kidera
-
+* [Core Story and User Interviews](https://github.com/artshumrc/search-hackathon/blob/c56988d5e2e95ae70ac1bac25127e664ebc6ecdd/Design_Branding/Core%20Story%20and%20User%20Interviews.docx), by Brian Thurber
+[Branding concepts](https://github.com/artshumrc/search-hackathon/blob/66d01b34d31597243f77ea9da06de610638acbbf/Design_Branding/Branding%20%2B%20Design_Powerpoint.pptx), by Gwen Kidera
 
 **Hackathon References**
 * Github Contents
