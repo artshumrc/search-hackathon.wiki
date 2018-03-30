@@ -1,3 +1,8 @@
+**Day One outcomes**
+* Core Story and User Interviews, by Brian Thurber
+* Branding concepts, Gwen Kidera
+
+
 **Hackathon References**
 * Github Contents
      * [Design branding reference material](https://github.com/artshumrc/search-hackathon/tree/master/Design_Branding)
